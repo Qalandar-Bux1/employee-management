@@ -58,7 +58,9 @@ DB_PASSWORD=your_password
 
 ## Screenshots
 
-Add application screenshots here after deployment or local verification.
+![Employee list view](screenshots/imag1.png)
+![Employee form view](screenshots/imag2.jpg)
+![Application overview](screenshots/image3.jpg)
 
 ## Footer
 
