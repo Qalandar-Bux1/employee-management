@@ -1,0 +1,26 @@
+export const dummyData = [
+    {
+        "id":1,
+        "firstName":"Employee",
+        "lastname":"One",
+        "email":"employee.one@example.com"
+    },
+    {
+        "id":2,
+        "firstName":"Employee",
+        "lastname":"Two",
+        "email":"employee.two@example.com"
+    },
+    {
+        "id":3,
+        "firstName":"Employee",
+        "lastname":"Three",
+        "email":"employee.three@example.com"
+    },
+    {
+        "id":4,
+        "firstName":"Employee",
+        "lastname":"Four",
+        "email":"employee.four@example.com"
+    }
+]
