@@ -1,0 +1,19 @@
+# Java / Maven
+**/target/
+**/*.class
+**/.mvn/
+
+# Node / React
+**/node_modules/
+**/build/
+**/dist/
+**/.env
+
+# IDE
+**/.idea/
+**/.vscode/
+**/*.iml
+
+# Credentials
+**/*.env
+**/application-local.properties
